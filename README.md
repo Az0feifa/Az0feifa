@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/avatar-gerald.svg" width="130" alt="Monograma de Gerald Azofeifa">
-</p>
-
 <h1 align="center">¡Hola! Soy Gerald Azofeifa 👋</h1>
 <p align="center"><strong>Marketing, diseño y tecnología para convertir ideas en proyectos reales.</strong></p>
 <p align="center">🇨🇷 Costa Rica · Desarrollo web · Inteligencia artificial · Automatización</p>
