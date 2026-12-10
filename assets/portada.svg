@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Gerald Azofeifa</title><desc id="desc">Marketing, tecnología y creatividad.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101b35"/><stop offset="1" stop-color="#164b58"/></linearGradient><linearGradient id="line"><stop stop-color="#45d4bf"/><stop offset="1" stop-color="#84a9ff"/></linearGradient></defs>
+<rect width="1200" height="300" rx="20" fill="url(#bg)"/><circle cx="1055" cy="55" r="150" fill="none" stroke="#7edbd1" stroke-opacity=".12" stroke-width="1"/><circle cx="1055" cy="55" r="108" fill="none" stroke="#7edbd1" stroke-opacity=".2" stroke-width="1"/><path d="M840 300L1200 100M900 300L1200 134M960 300L1200 168" stroke="#fff" stroke-opacity=".06"/>
+<rect x="70" y="62" width="50" height="4" rx="2" fill="url(#line)"/><text x="70" y="124" font-family="Arial, sans-serif" font-size="45" font-weight="700" letter-spacing="1" fill="#fff">GERALD AZOFEIFA</text><text x="72" y="166" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#9ce9df">MARKETING  ·  TECNOLOGÍA  ·  CREATIVIDAD</text><text x="72" y="227" font-family="Arial, sans-serif" font-size="19" fill="#c5d8e5">Ideas que se convierten en experiencias digitales.</text>
+</svg>
