@@ -29,6 +29,9 @@ Combino **marketing digital, diseño y desarrollo** para crear experiencias que 
 
 <a href="https://github.com/Az0feifa/TicoTV"><img src="./assets/proyectos/ticotv.svg" alt="TicoTV: aplicación multimedia para Mac" width="32%"></a>
 <a href="https://az0feifa.github.io/estilo-granja-demo/"><img src="./assets/proyectos/granja.svg" alt="Estilo y Granja: muestra de catálogo" width="32%"></a>
+<a href="https://az0feifa.github.io/perfumeria-demo/"><img src="./assets/proyectos/velora.svg" alt="Velora Perfumería: tienda en línea de muestra" width="32%"></a>
+
+<a href="https://fincadelhuevo.com/"><img src="./assets/proyectos/fincadelhuevo.svg" alt="Finca del Huevo: tienda en línea real" width="32%"></a>
 
 **[Asociación Fantasía](https://asociacion-fantasia-cr.netlify.app/)** · Demo ficticia con servicios, ahorro, beneficios, portal y tienda de prueba. [Código](https://github.com/Az0feifa/asociacion-fantasia).
 
@@ -39,6 +42,10 @@ Combino **marketing digital, diseño y desarrollo** para crear experiencias que 
 **[TicoTV](https://github.com/Az0feifa/TicoTV)** · Aplicación nativa para macOS que reúne contenido audiovisual de fuentes externas.
 
 **[Estilo & Granja](https://az0feifa.github.io/estilo-granja-demo/)** · Muestra de catálogo de productos de finca; en esta versión los pedidos no se envían. [Código](https://github.com/Az0feifa/estilo-granja-demo).
+
+**[Velora Perfumería](https://az0feifa.github.io/perfumeria-demo/)** · Demo ficticia de una perfumería en línea con catálogo, vista rápida, carrito, quiz para encontrar tu aroma y pago simulado.
+
+**[Finca del Huevo](https://fincadelhuevo.com/)** · Tienda en línea real de una finca en Cahuita: los clientes piden huevos y productos de finca desde el celular y siguen su pedido.
 
 ### 🛠️ Herramientas que utilizo
 
