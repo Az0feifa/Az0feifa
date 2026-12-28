@@ -32,6 +32,7 @@ Combino **marketing digital, diseño y desarrollo** para crear experiencias que 
 <a href="https://az0feifa.github.io/perfumeria-demo/"><img src="./assets/proyectos/velora.svg" alt="Velora Perfumería: tienda en línea de muestra" width="32%"></a>
 
 <a href="https://fincadelhuevo.com/"><img src="./assets/proyectos/fincadelhuevo.svg" alt="Finca del Huevo: tienda en línea real" width="32%"></a>
+<a href="https://github.com/Az0feifa/despeja"><img src="./assets/proyectos/despeja.svg" alt="Despeja: app gratuita para liberar espacio en Mac" width="32%"></a>
 
 **[Asociación Fantasía](https://asociacion-fantasia-cr.netlify.app/)** · Demo ficticia con servicios, ahorro, beneficios, portal y tienda de prueba. [Código](https://github.com/Az0feifa/asociacion-fantasia).
 
@@ -46,6 +47,8 @@ Combino **marketing digital, diseño y desarrollo** para crear experiencias que 
 **[Velora Perfumería](https://az0feifa.github.io/perfumeria-demo/)** · Demo ficticia de una perfumería en línea con catálogo, vista rápida, carrito, quiz para encontrar tu aroma y pago simulado.
 
 **[Finca del Huevo](https://fincadelhuevo.com/)** · Tienda en línea real de una finca en Cahuita: los clientes piden huevos y productos de finca desde el celular y siguen su pedido.
+
+**[Despeja](https://github.com/Az0feifa/despeja)** · App gratuita y de código abierto para Mac que libera espacio, encuentra duplicados, desinstala apps y muestra qué ocupa el disco. Sin cuentas ni conexión a internet. [Descargar](https://github.com/Az0feifa/despeja/releases/latest).
 
 ### 🛠️ Herramientas que utilizo
 
