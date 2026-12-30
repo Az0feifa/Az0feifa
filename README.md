@@ -1,63 +1,96 @@
-<h1 align="center">¡Hola! Soy Gerald Azofeifa 👋</h1>
-<p align="center"><strong>Marketing, diseño y tecnología para convertir ideas en proyectos reales.</strong></p>
-<p align="center">🇨🇷 Costa Rica · Desarrollo web · Inteligencia artificial · Automatización</p>
+<h1 align="center">Hola, soy Gerald Azofeifa 👋</h1>
+<p align="center"><strong>Hago marketing digital y contenido, y también construyo las webs y herramientas que hacen falta para que funcione.</strong></p>
+<p align="center">🇨🇷 Costa Rica</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gerald-azofeifa/">LinkedIn</a> &nbsp; • &nbsp;
-  <a href="https://github.com/Az0feifa?tab=repositories">Mis repositorios</a> &nbsp; • &nbsp;
-  <a href="https://asociacion-fantasia-cr.netlify.app/">Ver demo web</a>
+  <a href="https://www.linkedin.com/in/gerald-azofeifa/">Escribime por LinkedIn</a> &nbsp; • &nbsp;
+  <a href="#muestras-para-negocios">Ver muestras web</a> &nbsp; • &nbsp;
+  <a href="https://github.com/Az0feifa?tab=repositories">Repositorios</a>
 </p>
 
 ---
 
-### 👨‍💻 Un poco sobre mí
+### Qué hago
 
-Combino **marketing digital, diseño y desarrollo** para crear experiencias que se puedan usar y herramientas que resuelvan problemas concretos. Me gusta explorar la inteligencia artificial y convertir tareas repetitivas en sistemas más sencillos.
+- **Webs para negocios.** Menús, catálogos y tiendas pensados primero para el celular, con el pedido directo a WhatsApp cuando eso es lo que la gente usa.
+- **Contenido y diseño.** Piezas gráficas, video e ideas para marcas y negocios.
+- **Automatización con IA.** Cuando detecto un proceso repetitivo, intento convertirlo en un sistema.
 
-- 🌐 Creo sitios web y experiencias digitales adaptables.
-- ⚙️ Experimento con IA, integraciones y automatización de procesos.
-- 🎨 Diseño contenido visual y desarrollo ideas para marcas y negocios.
-- 🧪 Pruebo y mejoro cada proyecto antes de darlo por terminado.
+### Proyectos que ya se pueden usar
 
-> Cuando detecto un proceso repetitivo, intento convertirlo en un sistema.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://fincadelhuevo.com/"><img src="./assets/proyectos/fincadelhuevo.svg" alt="Finca del Huevo: tienda en línea real" width="100%"></a>
+<p><strong><a href="https://fincadelhuevo.com/">Finca del Huevo</a></strong><br>Tienda en línea de una finca en Cahuita. Los clientes piden huevos y productos de finca desde el celular y siguen su pedido.</p>
+<p><a href="https://fincadelhuevo.com/">Ver la tienda</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Az0feifa/despeja"><img src="./assets/proyectos/despeja.svg" alt="Despeja: app gratuita para liberar espacio en Mac" width="100%"></a>
+<p><strong><a href="https://github.com/Az0feifa/despeja">Despeja</a></strong><br>App gratuita y de código abierto para Mac. Libera espacio, encuentra duplicados y desinstala apps, sin cuentas ni conexión a internet.</p>
+<p><a href="https://github.com/Az0feifa/despeja/releases/latest">Descargar</a> · <a href="https://github.com/Az0feifa/despeja">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Az0feifa/TicoTV"><img src="./assets/proyectos/ticotv.svg" alt="TicoTV: aplicación multimedia para Mac" width="100%"></a>
+<p><strong><a href="https://github.com/Az0feifa/TicoTV">TicoTV</a></strong><br>App nativa para Mac que reúne en un solo lugar contenido audiovisual de fuentes externas.</p>
+<p><a href="https://github.com/Az0feifa/TicoTV/releases/latest">Descargar</a> · <a href="https://github.com/Az0feifa/TicoTV">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Az0feifa/juego-stop"><img src="./assets/proyectos/stop.svg" alt="STOP Live: juego de categorías" width="100%"></a>
+<p><strong><a href="https://github.com/Az0feifa/juego-stop">STOP Live</a></strong><br>El juego de Stop, para jugar en un mismo dispositivo o en salas en línea de 2 a 12 personas, con rondas y marcador.</p>
+<p><a href="https://github.com/Az0feifa/juego-stop">Código</a></p>
+</td>
+</tr>
+</table>
 
-### 🚀 Proyectos destacados
+### Muestras para negocios
 
-<a href="https://asociacion-fantasia-cr.netlify.app/"><img src="./assets/proyectos/asociacion.svg" alt="Asociación Fantasía: servicios y comunidad" width="32%"></a>
-<a href="https://github.com/Az0feifa/juego-stop"><img src="./assets/proyectos/stop.svg" alt="STOP Live: juego de categorías" width="32%"></a>
-<a href="https://az0feifa.github.io/gerald-web-muestra/?v=2"><img src="./assets/proyectos/limpiapro.svg" alt="LimpiaPro Express: muestra web de servicios" width="32%"></a>
+Las hice para enseñar cómo podría verse la web de un negocio. Son demostraciones: no se cobra nada.
 
-<a href="https://github.com/Az0feifa/TicoTV"><img src="./assets/proyectos/ticotv.svg" alt="TicoTV: aplicación multimedia para Mac" width="32%"></a>
-<a href="https://az0feifa.github.io/estilo-granja-demo/"><img src="./assets/proyectos/granja.svg" alt="Estilo y Granja: muestra de catálogo" width="32%"></a>
-<a href="https://az0feifa.github.io/perfumeria-demo/"><img src="./assets/proyectos/velora.svg" alt="Velora Perfumería: tienda en línea de muestra" width="32%"></a>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Az0feifa/foody"><img src="./assets/proyectos/foody.svg" alt="Foody: menú de donas y queques con pedido por WhatsApp" width="100%"></a>
+<p><strong><a href="https://github.com/Az0feifa/foody">Foody</a></strong><br>Menú en línea para un negocio de comida: combos por temporada, un queque que se arma y se ve en vivo, y el pedido listo para enviar por WhatsApp.</p>
+<p><a href="https://github.com/Az0feifa/foody">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://az0feifa.github.io/perfumeria-demo/"><img src="./assets/proyectos/velora.svg" alt="Velora Perfumería: tienda en línea de muestra" width="100%"></a>
+<p><strong><a href="https://az0feifa.github.io/perfumeria-demo/">Velora Perfumería</a></strong><br>Perfumería en línea con catálogo, vista rápida, carrito, quiz para encontrar tu aroma y pago simulado.</p>
+<p><a href="https://az0feifa.github.io/perfumeria-demo/">Ver la muestra</a> · <a href="https://github.com/Az0feifa/perfumeria-demo">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://az0feifa.github.io/gerald-web-muestra/?v=2"><img src="./assets/proyectos/limpiapro.svg" alt="LimpiaPro Express: muestra web de servicios" width="100%"></a>
+<p><strong><a href="https://az0feifa.github.io/gerald-web-muestra/?v=2">LimpiaPro Express</a></strong><br>Web de servicios de limpieza con un cotizador de tres pasos que prepara el mensaje de WhatsApp.</p>
+<p><a href="https://az0feifa.github.io/gerald-web-muestra/?v=2">Ver la muestra</a> · <a href="https://github.com/Az0feifa/gerald-web-muestra">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://az0feifa.github.io/estilo-granja-demo/"><img src="./assets/proyectos/granja.svg" alt="Estilo y Granja: muestra de catálogo" width="100%"></a>
+<p><strong><a href="https://az0feifa.github.io/estilo-granja-demo/">Estilo &amp; Granja</a></strong><br>Catálogo de productos de finca. En esta versión los pedidos no se envían.</p>
+<p><a href="https://az0feifa.github.io/estilo-granja-demo/">Ver la muestra</a> · <a href="https://github.com/Az0feifa/estilo-granja-demo">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://asociacion-fantasia-cr.netlify.app/"><img src="./assets/proyectos/asociacion.svg" alt="Asociación Fantasía: servicios y comunidad" width="100%"></a>
+<p><strong><a href="https://asociacion-fantasia-cr.netlify.app/">Asociación Fantasía</a></strong><br>Asociación solidarista ficticia con servicios, simulador de ahorro, portal y tienda de prueba.</p>
+<p><a href="https://asociacion-fantasia-cr.netlify.app/">Ver la muestra</a> · <a href="https://github.com/Az0feifa/asociacion-fantasia">Código</a></p>
+</td>
+</tr>
+</table>
 
-<a href="https://fincadelhuevo.com/"><img src="./assets/proyectos/fincadelhuevo.svg" alt="Finca del Huevo: tienda en línea real" width="32%"></a>
-<a href="https://github.com/Az0feifa/despeja"><img src="./assets/proyectos/despeja.svg" alt="Despeja: app gratuita para liberar espacio en Mac" width="32%"></a>
+### Herramientas
 
-**[Asociación Fantasía](https://asociacion-fantasia-cr.netlify.app/)** · Demo ficticia con servicios, ahorro, beneficios, portal y tienda de prueba. [Código](https://github.com/Az0feifa/asociacion-fantasia).
-
-**[STOP Live](https://github.com/Az0feifa/juego-stop)** · Juego de categorías para partidas locales o en salas en línea, con rondas y marcador.
-
-**[LimpiaPro Express](https://az0feifa.github.io/gerald-web-muestra/?v=2)** · Muestra ficticia de servicios de limpieza con un cotizador que prepara un mensaje de WhatsApp. [Código](https://github.com/Az0feifa/gerald-web-muestra).
-
-**[TicoTV](https://github.com/Az0feifa/TicoTV)** · Aplicación nativa para macOS que reúne contenido audiovisual de fuentes externas.
-
-**[Estilo & Granja](https://az0feifa.github.io/estilo-granja-demo/)** · Muestra de catálogo de productos de finca; en esta versión los pedidos no se envían. [Código](https://github.com/Az0feifa/estilo-granja-demo).
-
-**[Velora Perfumería](https://az0feifa.github.io/perfumeria-demo/)** · Demo ficticia de una perfumería en línea con catálogo, vista rápida, carrito, quiz para encontrar tu aroma y pago simulado.
-
-**[Finca del Huevo](https://fincadelhuevo.com/)** · Tienda en línea real de una finca en Cahuita: los clientes piden huevos y productos de finca desde el celular y siguen su pedido.
-
-**[Despeja](https://github.com/Az0feifa/despeja)** · App gratuita y de código abierto para Mac que libera espacio, encuentra duplicados, desinstala apps y muestra qué ocupa el disco. Sin cuentas ni conexión a internet. [Descargar](https://github.com/Az0feifa/despeja/releases/latest).
-
-### 🛠️ Herramientas que utilizo
-
-**Inteligencia artificial** · Hermes Agent · Claude · ChatGPT · Gemini  
-**Diseño y video** · Photoshop · Illustrator · Premiere Pro · After Effects · Affinity · CorelDRAW · Canva · DaVinci Resolve  
-**Web** · HTML · CSS · JavaScript · Node.js · WordPress  
+**Web** · HTML · CSS · JavaScript · TypeScript · Astro · Tailwind CSS · Node.js · WordPress  
+**Inteligencia artificial** · Claude · ChatGPT · Gemini · Hermes Agent  
+**Diseño y video** · Photoshop · Illustrator · Premiere Pro · After Effects · DaVinci Resolve · Affinity · CorelDRAW · Canva  
 **Automatización** · Python · APIs · Power Automate  
 **Plataformas** · GitHub · Netlify · Google Cloud · Microsoft 365
 
 ---
 
-<p align="center">Creatividad + tecnología para hacer que las ideas avancen.</p>
+<p align="center">¿Tenés un negocio y querés algo así? <a href="https://www.linkedin.com/in/gerald-azofeifa/">Escribime por LinkedIn</a>.</p>
