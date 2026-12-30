@@ -52,8 +52,8 @@ Las hice para enseñar cómo podría verse la web de un negocio. Son demostracio
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://foody-cr.netlify.app/"><img src="./assets/proyectos/foody.svg" alt="Foody: menús en línea para donas, pizzería y soda" width="100%"></a>
-<p><strong><a href="https://foody-cr.netlify.app/">Foody</a></strong><br>Un menú en línea que se adapta a cada negocio: donas, pizzería o soda, con tres paquetes que se cambian en vivo y el pedido listo para enviar por WhatsApp.</p>
+<a href="https://foody-cr.netlify.app/"><img src="./assets/proyectos/foody.svg" alt="Foody: menús en línea para seis rubros de comida" width="100%"></a>
+<p><strong><a href="https://foody-cr.netlify.app/">Foody</a></strong><br>Un menú en línea que se adapta a cada negocio: donas, pizzería, soda, cafetería, hamburguesas o marisquería, con tres paquetes que se cambian en vivo y el pedido listo para enviar por WhatsApp.</p>
 <p><a href="https://foody-cr.netlify.app/">Ver la muestra</a> · <a href="https://github.com/Az0feifa/foody">Código</a></p>
 </td>
 <td width="50%" valign="top">
