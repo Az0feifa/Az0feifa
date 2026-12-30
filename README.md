@@ -52,9 +52,9 @@ Las hice para enseñar cómo podría verse la web de un negocio. Son demostracio
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Az0feifa/foody"><img src="./assets/proyectos/foody.svg" alt="Foody: menú de donas y queques con pedido por WhatsApp" width="100%"></a>
-<p><strong><a href="https://github.com/Az0feifa/foody">Foody</a></strong><br>Menú en línea para un negocio de comida: combos por temporada, un queque que se arma y se ve en vivo, y el pedido listo para enviar por WhatsApp.</p>
-<p><a href="https://github.com/Az0feifa/foody">Código</a></p>
+<a href="https://foody-cr.netlify.app/"><img src="./assets/proyectos/foody.svg" alt="Foody: menú de donas y queques con pedido por WhatsApp" width="100%"></a>
+<p><strong><a href="https://foody-cr.netlify.app/">Foody</a></strong><br>Menú en línea para un negocio de comida: combos por temporada, un queque que se arma y se ve en vivo, y el pedido listo para enviar por WhatsApp.</p>
+<p><a href="https://foody-cr.netlify.app/">Ver la muestra</a> · <a href="https://github.com/Az0feifa/foody">Código</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://az0feifa.github.io/perfumeria-demo/"><img src="./assets/proyectos/velora.svg" alt="Velora Perfumería: tienda en línea de muestra" width="100%"></a>
